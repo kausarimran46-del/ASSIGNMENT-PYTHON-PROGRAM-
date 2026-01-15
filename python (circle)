@@ -1,0 +1,5 @@
+# write a python program to print the area of circle
+print ("enter the radius of a circle")
+r=(input)
+area="3.14*r*r"
+print ("area of a circle is:",area)
