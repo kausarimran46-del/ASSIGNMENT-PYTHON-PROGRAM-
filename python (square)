@@ -1,0 +1,7 @@
+#write a python program to calculate the area of square
+
+l=(input("enter length of square"))
+a ="l*l"
+p ="4*l"
+print("area of square is :", a)
+print("perimeter of square is:", p)

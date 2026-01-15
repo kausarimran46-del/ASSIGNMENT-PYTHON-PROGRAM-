@@ -1,0 +1,7 @@
+# write a python program to find area of triangle
+print("enter the base of triangle :")
+b=(input())
+print("enter the height of a triangle :")
+h=(input())
+area="0.5*b*h"
+print("area of triangle is :" ,area)
